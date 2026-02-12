@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>chat Socketio</title>
+    
+    <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+    <!-- <h1>Chat con Socket.io</h1> -->
+    <section id="chat">
+        <div>
+            <ul id="messages"></ul>
+        </div>
+        <form id="form">
+            <input type="text" name="message" id="input" placeholder="Type a message" autocomplete="off" />
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/client.js"></script>
+</body>
+
+
+</html>
